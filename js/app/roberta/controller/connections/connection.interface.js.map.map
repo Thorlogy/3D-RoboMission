@@ -1,0 +1,1 @@
+{"version":3,"file":"connection.interface.js","names":["define","require","exports","Object","defineProperty","value"],"sources":["app/roberta/controller/connections/connection.interface.js"],"mappings":"AAAAA,OAAO,CAAC,UAAW,YAAY,SAAUC,EAASC,GAC9CC,OAAOC,eAAeF,EAAS,aAAc,CAAEG,OAAO,GAC1D","sourceRoot":"/"}
